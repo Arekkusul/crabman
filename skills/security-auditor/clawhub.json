@@ -1,0 +1,10 @@
+{
+  "name": "Guardian",
+  "tagline": "Scan, score, and sandbox untrusted OpenClaw skills before execution",
+  "description": "Guardian automatically scans third-party OpenClaw skills for malicious patterns, scores their threat level (0-100), and runs them in sandboxed Docker containers. Built in response to the ClawHavoc incident where 12%+ of community skills were flagged as malicious.\n\nIt detects reverse shells, credential theft, data exfiltration, prototype pollution, VM escapes, obfuscated code, known-malicious npm packages, typosquatting, and lifecycle script abuse. The scanner produces detailed reports in markdown, JSON, or summary format with actionable recommendations.\n\nSandbox policies are automatically determined by threat score: STRICT (no network, no writes), MODERATE (localhost only, /tmp writes), or PERMISSIVE (outbound network, workspace writes). All containers run with dropped capabilities and no-new-privileges.",
+  "category": "utility",
+  "tags": ["security", "scanner", "sandbox", "audit", "trust"],
+  "version": "0.1.0",
+  "license": "MIT",
+  "pricing": "free"
+}

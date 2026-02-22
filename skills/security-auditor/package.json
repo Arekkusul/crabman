@@ -1,0 +1,43 @@
+{
+  "name": "@crabman/security-auditor",
+  "version": "0.1.0",
+  "description": "Guardian — Sandbox wrapper & security scanner for OpenClaw skills",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "guardian": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "metadata.json"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "postbuild": "chmod +x dist/cli.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "self-scan": "node dist/cli.js scan . --format summary --threshold CAUTION",
+    "package": "npm run build && npm pack",
+    "package:skill": "npm run build && tar -czf guardian.skill --no-xattrs -h SKILL.md metadata.json dist/"
+  },
+  "dependencies": {
+    "dockerode": "^4.0.4",
+    "yaml": "^2.7.0",
+    "glob": "^11.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0",
+    "@types/dockerode": "^3.3.34"
+  }
+}

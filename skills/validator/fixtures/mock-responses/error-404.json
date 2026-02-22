@@ -1,0 +1,7 @@
+{
+  "status": 404,
+  "body": {
+    "error": "Not Found",
+    "message": "The requested resource does not exist"
+  }
+}

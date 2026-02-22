@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Success",
+    "data": { "id": 1, "created": true }
+  }
+}

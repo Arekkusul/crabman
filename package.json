@@ -1,0 +1,19 @@
+{
+  "name": "crabman",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Custom skills for the OpenClaw AI assistant platform",
+  "workspaces": [
+    "skills/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "audit": "npm run audit --workspaces",
+    "package": "npm run package --workspaces"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

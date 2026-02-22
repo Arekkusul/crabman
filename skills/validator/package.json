@@ -1,0 +1,32 @@
+{
+  "name": "@crabman/validator",
+  "version": "0.1.0",
+  "description": "Verifier — State verification & truth-checking for OpenClaw agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "SKILL.md",
+    "metadata.json"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "package": "npm run build && npm pack",
+    "package:skill": "npm run build && tar -czf verifier.skill --no-xattrs -h SKILL.md metadata.json dist/"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0"
+  }
+}

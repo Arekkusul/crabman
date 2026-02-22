@@ -1,0 +1,19 @@
+{
+  "name": "verifier",
+  "version": "0.1.0",
+  "description": "State verification & truth-checking — confirms agent actions actually occurred",
+  "author": "crabman",
+  "license": "MIT",
+  "keywords": ["verification", "trust", "audit", "reliability", "hallucination"],
+  "category": "governance",
+  "runtime": "node",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "requires": {
+    "bins": [],
+    "os": ["linux", "darwin", "win32"]
+  },
+  "entrypoint": "dist/index.js",
+  "tools": ["verify", "verifyBatch", "getAuditTrail"]
+}

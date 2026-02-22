@@ -1,0 +1,7 @@
+{
+  "name": "hello-world-skill",
+  "version": "1.0.0",
+  "dependencies": {
+    "zod": "^3.22.0"
+  }
+}

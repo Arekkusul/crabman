@@ -1,0 +1,20 @@
+{
+  "name": "guardian",
+  "version": "0.1.0",
+  "description": "Security auditor that scans, scores, and sandboxes third-party OpenClaw skills before execution",
+  "author": "crabman",
+  "license": "MIT",
+  "keywords": ["security", "scanner", "sandbox", "audit", "trust"],
+  "category": "security",
+  "runtime": "node",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "requires": {
+    "bins": ["docker"],
+    "os": ["linux", "darwin"]
+  },
+  "entrypoint": "dist/index.js",
+  "bin": "dist/cli.js",
+  "tools": ["guardian_scan", "guardian_sandbox", "guardian_report"]
+}

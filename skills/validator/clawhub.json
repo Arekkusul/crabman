@@ -1,0 +1,10 @@
+{
+  "name": "Verifier",
+  "tagline": "Verify agent actions actually happened with evidence-based checks",
+  "description": "Verifier eliminates agent hallucination by providing secondary, evidence-based verification that actions actually completed. Every check collects cryptographic evidence (SHA-256 hashes, timestamps, snapshots) and logs to an append-only audit trail.\n\nSupports five check types: file verification (existence, content, hash, size), HTTP API verification (status codes, body matching, JSON path resolution), command verification (exit codes, stdout matching), state verification (custom sync/async predicates), and composite checks (AND/OR logic with short-circuit evaluation).\n\nFailed checks retry with configurable exponential backoff and jitter. The full audit trail is exportable as JSON or CSV for compliance and debugging. Zero runtime dependencies — uses only Node.js built-ins.",
+  "category": "utility",
+  "tags": ["verification", "trust", "audit", "reliability", "hallucination"],
+  "version": "0.1.0",
+  "license": "MIT",
+  "pricing": "free"
+}
